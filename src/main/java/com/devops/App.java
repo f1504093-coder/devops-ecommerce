@@ -14,7 +14,7 @@ public class App {
         System.out.println("2. Mobile");
         System.out.println("3. Headphones");
         System.out.println();
-        System.out.println("Devops CI Pipeline is working!");
+        System.out.println("Jenkins Webhook CI Test 2");
         System.out.println("================================");
     }
       
